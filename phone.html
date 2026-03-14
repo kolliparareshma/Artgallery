@@ -1,0 +1,181 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For More Queries – Vincent van Gogh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: #07102a;
+      color: #d4dde8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 50px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: #e8c97a;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    nav a {
+      font-size: 0.88rem;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    nav a:hover  { color: #e8c97a; }
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 20px 60px;
+      text-align: center;
+    }
+    .page-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      color: #e8c97a;
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+    .page-sub {
+      font-size: 0.88rem;
+      color: white;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .info-box {
+      background-color: #0d1b3e;
+      border: 1px solid rgba(201, 168, 76, 0.3);
+      border-radius: 8px;
+      padding: 40px 50px;
+      max-width: 460px;
+      width: 100%;
+      text-align: left;
+    }
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgb(253, 252, 252);
+    }
+    .info-item:first-child { padding-top: 0; }
+    .info-item:last-child  { border-bottom: none; padding-bottom: 0; }
+    .info-icon {
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .info-label {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #c9a84c;
+      margin-bottom: 5px;
+    }
+    .info-value {
+      font-size: 0.95rem;
+      color: #b0bec5;
+    }
+    footer {
+      background-color: #040d1f;
+      border-top: 1px solid rgba(201, 168, 76, 0.2);
+      padding: 30px 50px;
+      text-align: center;
+    }
+    .footer-thank {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: #e8c97a;
+      margin-bottom: 8px;
+    }
+    .footer-copy {
+      font-size: 0.78rem;
+      color: #4a5a70;
+    }
+    @media (max-width: 768px) {
+      header { padding: 14px 20px; }
+      nav { gap: 14px; }
+      nav a { font-size: 0.75rem; }
+      .info-box { padding: 30px 24px; }
+      .page-heading { font-size: 1.8rem; }
+      footer { padding: 30px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Van Gogh Museum</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="about.html">About</a>
+      <a href="facts.html">Facts</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <div class="main">
+    <h1 class="page-heading">For More Queries</h1>
+    <p class="page-sub">We are happy to help</p>
+    <div class="info-box">
+      <div class="info-item">
+        <span class="info-icon">📞</span>
+        <div>
+          <span class="info-label">Phone Number</span>
+          <span class="info-value">+31 20 570 5200</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">✉️</span>
+        <div>
+          <span class="info-label">Email Address</span>
+          <span class="info-value">@vangoghmuseum.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p class="footer-thank">Thank you for visiting the Van Gogh Museum.</p>
+    <p class="footer-copy">&copy; 2025 Van Gogh Museum. All rights reserved.</p>
+  </footer>

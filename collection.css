@@ -1,0 +1,250 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: #07102a;
+      color: #d4dde8;
+    }
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 50px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: #e8c97a;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 35px;
+      list-style: none;
+    }
+    nav a {
+      font-size: 0.88rem;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+    nav a:hover { 
+        color: #e8c97a;
+     }
+     .page-banner {
+      margin-top: 70px;
+      height: 260px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .banner-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      filter: brightness(0.3);
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .banner-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: #e8c97a;
+      letter-spacing: 0.06em;
+    }
+
+    .banner-content p {
+      color: #7a8aaa;
+      font-size: 0.88rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .banner-divider {
+      width: 60px;
+      height: 2px;
+      background: #c9a84c;
+      margin: 14px auto 0;
+    }
+
+    /* ── COLLECTION BODY ── */
+    .collection-body {
+      background-color: #07102a;
+      background-image: radial-gradient(rgba(201,168,76,0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+      padding: 60px 50px 80px;
+    }
+
+    /* ── SEARCH BAR ── */
+    .search-wrap {
+      max-width: 500px;
+      margin: 0 auto 50px;
+      position: relative;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      padding: 13px 50px 13px 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.35);
+      border-radius: 4px;
+      color: #d4dde8;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .search-wrap input::placeholder { color: #4a5a70; }
+    .search-wrap input:focus { border-color: #e8c97a; }
+
+    .search-wrap span {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #c9a84c;
+      font-size: 1rem;
+      pointer-events: none;
+    }
+
+    /* ── GRID ── */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .paint-card {
+      margin: 0;
+      background: #0d1b3e;
+      border: 1px solid rgba(201,168,76,0.2);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    }
+    .paint-card a{
+        text-decoration: none;
+        color: #7a8aaa;
+    }
+
+    .paint-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+      border-color: #e8c97a;
+    }
+
+    figure.paint-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.88);
+      transition: filter 0.3s;
+    }
+
+    figure.paint-card:hover img { filter: brightness(1.05); }
+
+    figcaption {
+      padding: 12px 14px 14px;
+      border-top: 1px solid rgba(201,168,76,0.15);
+    }
+
+    figcaption h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.95rem;
+      color: #e8c97a;
+      margin-bottom: 4px;
+    }
+
+    figcaption p {
+      font-size: 0.75rem;
+      color: #7a8aaa;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #040d1f;
+      border-top: 1px solid rgba(201,168,76,0.2);
+      padding: 40px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: #e8c97a;
+      text-decoration: none;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .footer-links a {
+      font-size: 0.82rem;
+      color: #7a8aaa;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover { color: #e8c97a; }
+
+    .footer-copy {
+      font-size: 0.78rem;
+      color: #4a5a70;
+    }
+
+    /* ── MEDIA QUERIES ── */
+    @media (max-width: 1100px) {
+      .grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      header { padding: 14px 20px; }
+      nav { gap: 14px; }
+      nav a { font-size: 0.75rem; }
+      .collection-body { padding: 40px 20px 60px; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      footer { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: 1fr; }
+      .banner-content h1 { font-size: 2rem; }
+    }

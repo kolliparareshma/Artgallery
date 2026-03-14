@@ -1,0 +1,231 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 50px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: #e8c97a;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 35px;
+      list-style: none;
+    }
+
+    nav a {
+      font-size: 0.88rem;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e8c97a;
+    }
+    .hero {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.45);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(7, 16, 42, 0.55);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: #ffffff;
+      padding: 0 20px;
+    }
+    h1{
+      opacity: 0;
+      animation: fadeInDown 1s ease-in forwards;
+    }
+    .subtitle{
+      opacity: 0;
+      animation: fadeInDown 1s ease-in forwards;
+    }
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      color: #e8c97a;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+
+    .hero-content .subtitle {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #d4dde8;
+      letter-spacing: 0.25em;
+      margin-top: 8px;
+      text-transform: uppercase;
+    }
+    .divider {
+      width: 70px;
+      height: 2px;
+      background: #c9a84c;
+      margin: 22px auto;
+    }
+    .hero-content .quote {
+      font-style: italic;
+      font-size: 1rem;
+      color: #b0bec5;
+      max-width: 480px;
+      margin: 0 auto 30px;
+      line-height: 1.8;
+    }
+    .btn-explore {
+      display: inline-block;
+      padding: 12px 36px;
+      border: 2px solid #c9a84c;
+      color: #c9a84c;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-family: 'Lato', sans-serif;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .btn-explore:hover {
+      background: #c9a84c;
+      color: #07102a;
+    }
+     .paintings {
+      background: #07102a;
+      padding: 80px 50px;
+      text-align: center;
+    }
+    .paintings h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #e8c97a;
+      margin-bottom: 10px;
+    }
+
+    .paintings .section-sub {
+      color: #7a8aaa;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 50px;
+    }
+
+    .paintings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .paint-card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(201, 168, 76, 0.25);
+      cursor: pointer;
+    }
+
+    .paint-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease, filter 0.4s ease;
+      filter: brightness(0.85);
+    }
+
+    .paint-card:hover img {
+      transform: scale(1.07);
+      filter: brightness(1);
+    }
+
+    .paint-info {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(7, 16, 42, 0.95), transparent);
+      padding: 30px 16px 16px;
+      transform: translateY(10px);
+    }
+
+    .paint-card:hover .paint-info {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .carousel-caption-custom h3{
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: #f6cc63;
+      margin-bottom: 4px;
+    }
+
+     p {
+      font-size: 0.75rem;
+      color: #d4e2f0;
+    }
+    footer {
+      background: #040d1f;
+      border-top: 1px solid rgba(201, 168, 76, 0.2);
+      padding: 40px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      text-align: center;
+    }
+    .footer-copy {
+      font-size: 0.78rem;
+      color: #738194;
+      text-align: center;
+    }
